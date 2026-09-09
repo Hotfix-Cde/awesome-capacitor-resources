@@ -28,6 +28,7 @@ A curated list of awesome plugins, tools, and resources for the **Capacitor** pl
 - [Capacitor Assets](https://github.com/ionic-team/capacitor-assets) - Generate splash screens and icons for iOS and Android.
 - [Capacitor Docgen](https://github.com/ionic-team/capacitor-docgen) - Generate README markdown and JSON from plugin source code.
 - [Trapeze](https://github.com/ionic-team/trapeze) - A tool for automating mobile project configuration.
+- [Capgo](https://capgo.app) - Open-source live updates / OTA for Capacitor (channels, rollback, works with any CI/CD).
 
 ---
 
